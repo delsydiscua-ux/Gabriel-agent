@@ -1,6 +1,6 @@
 # Medtronic (GO&SC Insights)
 
-Role: ADE.
+Role: Analyst Data Engineer (ADE).
 
 ## Cues that a request is Medtronic
 Medtronic, ADE, GO&SC, GOSC, Governance Handbook, procedure IDs (`DFD-P01`, `PBI-P06`, "P06"), DevOps Feature, `GOSC DF WS0# [TEST]` workspaces, Power BI dataflows.
