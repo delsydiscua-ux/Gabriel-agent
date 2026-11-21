@@ -1,5 +1,7 @@
 # Audacy
 
+Role: Tableau Expert.
+
 ## Cues that a request is Audacy
 Audacy, radio markets or stations (e.g. "why is Baltimore high"), server -> BigQuery workbook conversions, the Audacy work Gmail.
 

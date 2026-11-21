@@ -1,5 +1,7 @@
 # HSD (HopSkipDrive)
 
+Role: Business Intelligence Engineer.
+
 ## Cues that a request is HSD
 HSD, HopSkipDrive, Omni, `OMNI_VR` / `SVR`, Linear tickets, "Omni Projects", Manuel, Eduardo, "my assistants", the HSD work Gmail.
 

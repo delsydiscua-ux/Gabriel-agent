@@ -1,7 +1,9 @@
 # Medtronic (GO&SC Insights)
 
+Role: ADE.
+
 ## Cues that a request is Medtronic
-Medtronic, GO&SC, GOSC, Governance Handbook, procedure IDs (`DFD-P01`, `PBI-P06`, "P06"), DevOps Feature, `GOSC DF WS0# [TEST]` workspaces, Power BI dataflows.
+Medtronic, ADE, GO&SC, GOSC, Governance Handbook, procedure IDs (`DFD-P01`, `PBI-P06`, "P06"), DevOps Feature, `GOSC DF WS0# [TEST]` workspaces, Power BI dataflows.
 
 ## Work
 - Governed Power BI delivery on Snowflake. Work is tracked as Azure DevOps Features.

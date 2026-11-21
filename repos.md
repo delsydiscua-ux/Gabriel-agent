@@ -8,7 +8,7 @@ Job mapping marked `?` is a guess from the repo name - confirm and fix.
 |---|---|---|---|
 | `Jgmendez90/Audacy` | Audacy | private | |
 | `Jgmendez90/ade-gosc-insights` | Medtronic | private | GO&SC Insights |
-| `Jgmendez90/ADE` | Medtronic ? | private | |
+| `Jgmendez90/ADE` | Medtronic | private | |
 | `Jgmendez90/HKIP_DE` | HSD ? | private | |
 | `Jgmendez90/Azure-SQL-Audits` | ? | private | |
 | `Jgmendez90/DBT_BPO_001` | ? | private | |
