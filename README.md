@@ -6,6 +6,8 @@ Gabriel's personal assistant for his three jobs (Audacy, Medtronic, HSD), plus t
 - `CLAUDE.md` - how the assistant works: routing between jobs, client-separation and confirmation rules. Loaded automatically by Claude Code in this repo.
 - `jobs/audacy/`, `jobs/medtronic/`, `jobs/hsd/` - one README per job: cues, work, skills, sources, people, conventions.
 
+- `repos.md` - registry of all of Gabriel's repositories by job; sessions here attach them on demand.
+
 Tasks and status live in Notion (Work Hub), not here.
 
 ## Battle Brief
