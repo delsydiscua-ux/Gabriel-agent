@@ -6,6 +6,9 @@ Job mapping marked `?` is a guess from the repo name - confirm and fix.
 
 | Repo | Job | Visibility | Notes |
 |---|---|---|---|
+| `Jgmendez90/gabriel-personal-assistant` | all (this hub) | private | assistant + Battle Brief |
+| `Jgmendez90/md-household-finances` | household | private | shared with Delsy; no financial data in git |
+| `Jgmendez90/Job-Applications` | personal | private | |
 | `Jgmendez90/Audacy` | Audacy | private | |
 | `Jgmendez90/ade-gosc-insights` | Medtronic | private | GO&SC Insights |
 | `Jgmendez90/ADE` | Medtronic | private | |
