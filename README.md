@@ -1,4 +1,4 @@
-# Household & Finances
+# MD Household Finances
 
 Shared assistant repo for the Mendez-Discua household, used by Gabriel and Delsy.
 
