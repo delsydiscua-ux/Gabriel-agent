@@ -1,4 +1,4 @@
-# Gabriel Agent
+# Gabriel Personal Assistant
 
 Gabriel's personal assistant for his three jobs (Audacy, Medtronic, HSD), plus the Battle Brief page that lays out his day.
 
