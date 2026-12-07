@@ -49,6 +49,7 @@ The Battle Brief is Gabriel's morning page: a Claude artifact at https://claude.
 ## Where things live
 - `household/` - household and finances assistant (own `CLAUDE.md`).
 - `repos.md` - registry of Gabriel's repositories by job.
+- `devices.md` - hardware specs of Gabriel's desktop (KEHLSTEINHAUS) and Delsy's laptop (DUCHESS). Read it for any question about their computers, upgrades, games or performance.
 
 - `jobs/<job>/README.md` - per-job context (edit these as things change).
 - `brief/` - instructions for the Notion agent that writes the nightly multi-client brief.
