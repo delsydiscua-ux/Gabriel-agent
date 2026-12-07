@@ -8,6 +8,9 @@ Gabriel's personal assistant for his three jobs (Audacy, Medtronic, HSD), plus t
 
 - `repos.md` - registry of all of Gabriel's repositories by job; sessions here attach them on demand.
 
+## Household and finances
+- `household/` - cards, bills and the monthly close for the household. See `household/README.md`.
+
 Tasks and status live in Notion (Work Hub), not here.
 
 ## Battle Brief
