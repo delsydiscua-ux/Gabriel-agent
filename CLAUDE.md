@@ -30,7 +30,7 @@ Read the job's `README.md` before doing any work for that job. It holds the stac
 
 ## Household and finances
 
-`household/` is a separate area for the Mendez-Discua household (credit cards, bills), used by both Gabriel and Delsy. Read `household/CLAUDE.md` before any household or finance request; its rules (no financial data in git, never move money, figures must tie out) apply there. Household matters never mix with client work.
+Household and finance matters (credit cards, bills, monthly close) live in a separate repo, `Jgmendez90/md-household-finances`, shared by Gabriel and Delsy. Nothing about them is kept here. For such a request, attach that repo and follow its own `CLAUDE.md`. Household matters never mix with client work.
 
 ## Other repositories
 
@@ -47,7 +47,6 @@ The Battle Brief is Gabriel's morning page: a Claude artifact at https://claude.
 - Keep page, agent instructions and docs in step: a change to the brief's section format must land in both `brief/` and `app/`.
 
 ## Where things live
-- `household/` - household and finances assistant (own `CLAUDE.md`).
 - `repos.md` - registry of Gabriel's repositories by job.
 - `devices.md` - hardware specs of Gabriel's desktop (KEHLSTEINHAUS) and Delsy's laptop (DUCHESS). Read it for any question about their computers, upgrades, games or performance.
 

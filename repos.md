@@ -8,7 +8,7 @@ These four are the ones Gabriel works in day to day. Everything else below is se
 
 | Repo | Area | What it is |
 |---|---|---|
-| `Jgmendez90/gabriel-personal-assistant` | Personal | This hub: assistant, Battle Brief, household, devices |
+| `Jgmendez90/gabriel-personal-assistant` | Personal | This hub: assistant, Battle Brief, devices |
 | `Jgmendez90/ADE` | Medtronic | ADE GO&SC Insights - skills and project knowledge (Internal Use Only) |
 | `Jgmendez90/HKIP_DE` | HSD | Personal Claude Code skills, rules, memory and Snowflake queries for HSD work; company repos (e.g. de-dbt-data) live on their own remotes |
 | `Jgmendez90/Audacy` | Audacy | Tableau and BigQuery work |
@@ -20,7 +20,7 @@ Job mapping marked `?` is a guess from the repo name - confirm and fix.
 | Repo | Job | Visibility | Notes |
 |---|---|---|---|
 | `Jgmendez90/gabriel-personal-assistant` | all (this hub) | private | assistant + Battle Brief |
-| `Jgmendez90/md-household-finances` | household | private | merged into `household/` here on 2026-12-07; kept as a copy |
+| `Jgmendez90/md-household-finances` | household | private | the one home for household and finances; shared with Delsy |
 | `Jgmendez90/Job-Applications` | personal | private | |
 | `Jgmendez90/Audacy` | Audacy | private | main |
 | `Jgmendez90/ade-gosc-insights` | Medtronic | private | GO&SC Insights |
